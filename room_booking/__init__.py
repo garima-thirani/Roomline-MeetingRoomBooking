@@ -1,0 +1,1 @@
+"""Synthetic meeting-room booking assistant."""
