@@ -1,0 +1,11 @@
+{
+  "company": "Optum",
+  "rooms": [
+    {"id": "GGN-01", "name": "GGN 01", "location": "Gurugram · Optum Office Building, DLF Cyber City · Level 1", "capacity": 4, "equipment": ["projector", "whiteboard", "video_conferencing", "extension_cable", "markers", "notebooks", "pens"]},
+    {"id": "GGN-02", "name": "GGN 02", "location": "Gurugram · Optum Office Building, DLF Cyber City · Level 2", "capacity": 8, "equipment": ["projector", "whiteboard", "extension_cable", "markers", "notebooks", "pens"]},
+    {"id": "GGN-03", "name": "GGN 03", "location": "Gurugram · Optum Office Building, DLF Cyber City · Level 2", "capacity": 10, "equipment": ["projector", "whiteboard", "video_conferencing", "extension_cable", "markers", "notebooks", "pens"]},
+    {"id": "NOI-01", "name": "NOI 01", "location": "Noida · Optum Office Building, Sector 62 · Level 1", "capacity": 4, "equipment": ["projector", "whiteboard", "video_conferencing", "extension_cable", "markers", "notebooks", "pens"]},
+    {"id": "NOI-02", "name": "NOI 02", "location": "Noida · Optum Office Building, Sector 62 · Level 2", "capacity": 8, "equipment": ["projector", "whiteboard", "extension_cable", "markers", "notebooks", "pens"]},
+    {"id": "NOI-03", "name": "NOI 03", "location": "Noida · Optum Office Building, Sector 62 · Level 3", "capacity": 10, "equipment": ["projector", "whiteboard", "video_conferencing", "extension_cable", "markers", "notebooks", "pens"]}
+  ]
+}
